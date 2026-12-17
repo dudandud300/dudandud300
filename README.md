@@ -1,6 +1,6 @@
 # Мои проекты по анализу данных
 
-Здесь я собираю пет-проекты и учебные исследования. В таблицах есть ссылки на источники данных. Если нужна учебная версия набора, напиши мне в Telegram или на почту.
+Здесь я собираю пет-проекты и учебные исследования. Ссылки на данные собраны в таблицах, полные библиографические записи приведены в конце страницы.
 
 [Telegram @llllebror](https://t.me/llllebror) · [podenisov@isras.ru](mailto:podenisov@isras.ru)
 
@@ -31,8 +31,49 @@
 | **От одной таблицы к базе данных оператора связи**<br>PostgreSQL · DuckDB · R | Разделил данные 7 043 абонентов на связанные таблицы клиентов и услуг. Отдельно спроектировал базы для отзывов о товарах и опросов ВЦИОМ. | [Telco Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) · [Отзывы о товарах](https://www.kaggle.com/datasets/mexwell/womens-e-commerce-clothing-reviews) · [ВЦИОМ 2024](https://wciom.ru/analytical-reviews/analiticheskii-obzor/schaste-v-rossii-monitoring-20112024) · [ВЦИОМ 2025](https://wciom.ru/analytical-reviews/analiticheskii-obzor/schaste-v-rossii-monitoring-16042025) |
 
 <details>
-<summary>Об исследовании РМЭЗ НИУ ВШЭ</summary>
+<summary>Источники данных и цитирование</summary>
 
-«Российский мониторинг экономического положения и здоровья населения НИУ ВШЭ (RLMS HSE)», проводимый Национальным исследовательским университетом Высшей школой экономики и ООО «Демоскоп» при участии Института социологии Федерального научно-исследовательского социологического центра РАН. (Сайт обследования [http://www.hse.ru/rlms](http://www.hse.ru/rlms))».
+**РМЭЗ НИУ ВШЭ**
+
+«Российский мониторинг экономического положения и здоровья населения НИУ ВШЭ (RLMS HSE)», проводимый Национальным исследовательским университетом "Высшая школа экономики" и ООО «Демоскоп» при участии Института социологии Федерального научно-исследовательского социологического центра РАН. (Сайт обследования RLMS HSE: [http://www.hse.ru/rlms](http://www.hse.ru/rlms))».
+
+[Данные обследования](https://www.hse.ru/rlms/spss) · [Правила цитирования](https://www.hse.ru/rlms/reference)
+
+**РосБРиС**
+
+[Российская база данных по рождаемости и смертности](https://www.nes.ru/demogr-fermort-data). Центр демографических исследований Российской экономической школы, Москва, Россия.
+
+Исходные файлы доступны у [Центра демографических исследований РЭШ](https://www.nes.ru/research-main/research-centers/demogr/demogr-fermort-data). [Условия использования](https://www.nes.ru/research-main/research-centers/demogr/demogr-fermort-agreement).
+
+**World Values Survey, волна 5**
+
+Inglehart, R., C. Haerpfer, A. Moreno, C. Welzel, K. Kizilova, J. Diez-Medrano, M. Lagos, P. Norris, E. Ponarin & B. Puranen et al. (eds.). 2018. *World Values Survey: Round Five - Country-Pooled Datafile*. Madrid, Spain & Vienna, Austria: JD Systems Institute & WVSA Secretariat. DOI [10.14281/18241.7](https://doi.org/10.14281/18241.7).
+
+Для анализа использована учебная выборка. Оригинальные файлы и документацию можно получить на [странице пятой волны WVS](https://www.worldvaluessurvey.org/WVSDocumentationWV5.jsp).
+
+**Bank Marketing**
+
+Moro, S., Rita, P., & Cortez, P. (2014). [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing). UCI Machine Learning Repository. DOI [10.24432/C5K306](https://doi.org/10.24432/C5K306). Лицензия исходного набора [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Это вероятный первоисточник учебного набора. В учебной версии 11 дополнительных полей, часть категорий перекодирована.
+
+**DataCo**
+
+Constante, F., Silva, F., & Pereira, A. (2019). [DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS](https://data.mendeley.com/datasets/8gx2fvg2k6/5). Mendeley Data, версия 5. DOI [10.17632/8gx2fvg2k6.5](https://doi.org/10.17632/8gx2fvg2k6.5). Лицензия исходного набора [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+В работе использована учебная база. Я сгруппировал данные по заказам, рассчитал задержки отправки и подготовил сводные таблицы.
+
+**Другие источники**
+
+- [Росстат](https://rosstat.gov.ru/). Распределение населения по уровню среднедушевых доходов и величина прожиточного минимума по регионам России за 2023 год.
+- [Росстат](https://rosstat.gov.ru/). Выборочное наблюдение состояния здоровья населения, 2019 и 2022 годы. Использованы анкеты для населения в возрасте от 15 лет.
+- Роструд. [Открытые данные портала «Работа в России»](https://trudvsem.ru/opendata). Вакансии всех регионов России, срез на 30 сентября 2026 года.
+- Retailrocket. [Retailrocket recommender system dataset](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset). Kaggle. В работе использована учебная база DuckDB с дополнительными таблицами.
+- divu2001. [Coffee Shop Sales Analysis](https://www.kaggle.com/datasets/divu2001/coffee-shop-sales-analysis). Kaggle. В задании этот набор указан как прототип данных о продажах, а РМЭЗ НИУ ВШЭ как прототип панели домохозяйств.
+- kumarajarshi. [Life Expectancy (WHO)](https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who). Kaggle. Данные по странам за 2000-2015 годы.
+- datasnaek. [Chess Game Dataset (Lichess)](https://www.kaggle.com/datasets/datasnaek/chess). Kaggle.
+- BlastChar. [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Kaggle. Пример данных IBM.
+- mexwell. [Women’s E-Commerce Clothing Reviews](https://www.kaggle.com/datasets/mexwell/womens-e-commerce-clothing-reviews). Kaggle. Пример данных для схемы базы отзывов.
+- ВЦИОМ. «Счастье в России: мониторинг». Материалы от [20 ноября 2024 года](https://wciom.ru/analytical-reviews/analiticheskii-obzor/schaste-v-rossii-monitoring-20112024) и [16 апреля 2025 года](https://wciom.ru/analytical-reviews/analiticheskii-obzor/schaste-v-rossii-monitoring-16042025).
 
 </details>
