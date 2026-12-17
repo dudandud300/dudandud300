@@ -17,7 +17,7 @@
 
 | Проект | Что получилось | Данные |
 |---|---|---|
-| **[Сколько рабочих мест стоит за одним объявлением о найме?](https://github.com/dudandud300/russian-labor-market)**<br>PostgreSQL · Excel | В среднем 3,6. В 506 852 объявлениях работодатели указали 1 826 754 рабочих места. Больше всего объявлений в здравоохранении, а рабочих мест в строительстве. | [Работа в России](https://trudvsem.ru/opendata) |
+| **[Анализ вакансий в России](https://github.com/dudandud300/russian-labor-market)**<br>PostgreSQL | Сравнил число объявлений и рабочих мест по регионам и сферам занятости. Рассчитал медианные зарплаты по вакансиям. | [Работа в России](https://trudvsem.ru/opendata) |
 | **[Зарплатная премия за высшее образование после колледжа](https://github.com/dudandud300/education-wage-premium)**<br>Python · statsmodels | В группе 30-35 лет выпускники с высшим образованием зарабатывали в среднем на 21,8% больше с учетом других факторов. В группе 24-25 лет статистически значимого разрыва не обнаружил. | [РМЭЗ НИУ ВШЭ](https://www.hse.ru/rlms/spss) |
 | **[Калькулятор распределения доходов в 85 регионах](https://github.com/dudandud300/regional-income-distribution)**<br>Excel | Собрал в Excel калькулятор, который оценивает долю жителей с доходом выше заданного порога. Регион и число прожиточных минимумов можно менять. | [Росстат](https://rosstat.gov.ru/) |
 | **[Продолжительность здоровой жизни в Тверской области](https://github.com/dudandud300/population-health-and-mortality)**<br>Python · R | Рассчитал ожидаемое число лет в хорошем здоровье с 15 лет. С 2019 по 2022 год у мужчин оно сократилось на 1,63 года, у женщин на 0,10 года. | [РосБРиС](https://www.nes.ru/research-main/research-centers/demogr/demogr-fermort-data) · [Росстат](https://rosstat.gov.ru/) |
@@ -67,7 +67,7 @@ Constante, F., Silva, F., & Pereira, A. (2019). [DataCo SMART SUPPLY CHAIN FOR B
 
 - [Росстат](https://rosstat.gov.ru/). Распределение населения по уровню среднедушевых доходов и величина прожиточного минимума по регионам России за 2023 год.
 - [Росстат](https://rosstat.gov.ru/). Выборочное наблюдение состояния здоровья населения, 2019 и 2022 годы. Использованы анкеты для населения в возрасте от 15 лет.
-- Роструд. [Открытые данные портала «Работа в России»](https://trudvsem.ru/opendata). Вакансии всех регионов России, срез на 30 сентября 2026 года.
+- Роструд. [Открытые данные портала «Работа в России»](https://trudvsem.ru/opendata). Вакансии по регионам России.
 - Retailrocket. [Retailrocket recommender system dataset](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset). Kaggle. В работе использована учебная база DuckDB с дополнительными таблицами.
 - divu2001. [Coffee Shop Sales Analysis](https://www.kaggle.com/datasets/divu2001/coffee-shop-sales-analysis). Kaggle. В задании этот набор указан как прототип данных о продажах, а РМЭЗ НИУ ВШЭ как прототип панели домохозяйств.
 - kumarajarshi. [Life Expectancy (WHO)](https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who). Kaggle. Данные по странам за 2000-2015 годы.
