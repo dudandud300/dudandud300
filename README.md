@@ -13,11 +13,10 @@
 | **[Какие заказы чаще отправляют с опозданием?](https://github.com/dudandud300/supply-chain-analytics)**<br>Python · DuckDB · SHAP | У Standard Class самая низкая доля задержек среди четырех классов доставки. Из-за большого числа заказов на него приходится 41,6% всех поздних отправок. | [DataCo](https://data.mendeley.com/datasets/8gx2fvg2k6/5) |
 | **[Можно ли объяснить всплеск продаж чая погодой?](https://github.com/dudandud300/consumer-demand-analysis)**<br>R · CausalImpact · GEE | За три дня число покупок чая в кофейне превысило прогноз на 19%. Разобрал, почему по одному ряду продаж нельзя выделить влияние погоды. | [Coffee Shop Sales](https://www.kaggle.com/datasets/divu2001/coffee-shop-sales-analysis) · [РМЭЗ НИУ ВШЭ](https://www.hse.ru/rlms/spss) |
 
-## Работа, доходы и здоровье
+## Доходы и здоровье
 
 | Проект | Что получилось | Данные |
 |---|---|---|
-| **[Анализ вакансий в России](https://github.com/dudandud300/russian-labor-market)**<br>PostgreSQL | Сравнил число объявлений и рабочих мест по регионам и сферам занятости. Рассчитал медианные зарплаты по вакансиям. | [Работа в России](https://trudvsem.ru/opendata) |
 | **[Калькулятор распределения доходов в 85 регионах](https://github.com/dudandud300/regional-income-distribution)**<br>Excel | Собрал в Excel калькулятор, который оценивает долю жителей с доходом выше заданного порога. Регион и число прожиточных минимумов можно менять. | [Росстат](https://rosstat.gov.ru/) |
 | **[Продолжительность здоровой жизни в Тверской области](https://github.com/dudandud300/population-health-and-mortality)**<br>Python · R | Рассчитал ожидаемое число лет в хорошем здоровье с 15 лет. С 2019 по 2022 год у мужчин оно сократилось на 1,63 года, у женщин на 0,10 года. | [РосБРиС](https://www.nes.ru/research-main/research-centers/demogr/demogr-fermort-data) · [Росстат](https://rosstat.gov.ru/) |
 | **[Два исследования по данным WVS и ВОЗ](https://github.com/dudandud300/applied-econometrics)**<br>Python · linearmodels | Проверил, как связь числа детей с удовлетворенностью жизнью зависит от финансового положения семьи. В отдельной работе сопоставил потребление алкоголя и продолжительность жизни по странам. | [WVS, волна 5](https://www.worldvaluessurvey.org/WVSDocumentationWV5.jsp) · [Life Expectancy (WHO)](https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who) |
@@ -66,7 +65,6 @@ Constante, F., Silva, F., & Pereira, A. (2019). [DataCo SMART SUPPLY CHAIN FOR B
 
 - [Росстат](https://rosstat.gov.ru/). Распределение населения по уровню среднедушевых доходов и величина прожиточного минимума по регионам России за 2023 год.
 - [Росстат](https://rosstat.gov.ru/). Выборочное наблюдение состояния здоровья населения, 2019 и 2022 годы. Использованы анкеты для населения в возрасте от 15 лет.
-- Роструд. [Открытые данные портала «Работа в России»](https://trudvsem.ru/opendata). Вакансии по регионам России.
 - Retailrocket. [Retailrocket recommender system dataset](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset). Kaggle. В работе использована учебная база DuckDB с дополнительными таблицами.
 - divu2001. [Coffee Shop Sales Analysis](https://www.kaggle.com/datasets/divu2001/coffee-shop-sales-analysis). Kaggle. В задании этот набор указан как прототип данных о продажах, а РМЭЗ НИУ ВШЭ как прототип панели домохозяйств.
 - kumarajarshi. [Life Expectancy (WHO)](https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who). Kaggle. Данные по странам за 2000-2015 годы.
